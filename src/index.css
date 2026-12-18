@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #070709;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: auto;
+  }
+
+  body {
+    margin: 0;
+    background-color: #070709;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(37, 99, 235, 0.35);
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #070709;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+  }
+}
+
+@layer utilities {
+  .halftone-strip {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.25px, transparent 1.25px);
+    background-size: 10px 10px;
+  }
+
+  .halftone-light {
+    background-image: radial-gradient(rgba(7, 7, 9, 0.12) 1.25px, transparent 1.25px);
+    background-size: 10px 10px;
+  }
+
+  .halftone-blue {
+    background-image: radial-gradient(rgba(37, 99, 235, 0.28) 1.4px, transparent 1.4px);
+    background-size: 12px 12px;
+  }
+
+  .sticker-frame {
+    background-color: #ffffff;
+    padding: 0.55rem;
+    border: 1px solid rgba(7, 7, 9, 0.12);
+    box-shadow: 0 18px 40px -16px rgba(7, 7, 9, 0.25);
+  }
+}

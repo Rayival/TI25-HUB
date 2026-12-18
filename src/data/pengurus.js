@@ -1,0 +1,232 @@
+export const DIVISI_TABS = [
+  { id: 'Semua', label: 'Semua' },
+  { id: 'BPH', label: 'BPH' },
+  { id: 'DEPR', label: 'DEPR' },
+  { id: 'DPD', label: 'DPD' },
+  { id: 'PSDM', label: 'PSDM' },
+  { id: 'Ketua Kelas', label: 'Ketua Kelas' },
+];
+
+export const DIVISI_META = {
+  BPH: {
+    nama: 'Badan Pengurus Harian',
+    singkatan: 'BPH',
+    deskripsi: 'Pengarah kebijakan strategis, administrasi, dan tata kelola keuangan angkatan.',
+  },
+  DEPR: {
+    nama: 'Divisi Event and Public Relations',
+    singkatan: 'DEPR',
+    deskripsi: 'Perencanaan agenda angkatan serta komunikasi relasi internal dan eksternal.',
+  },
+  DPD: {
+    nama: 'Divisi Publikasi, Dokumentasi, dan Desain',
+    singkatan: 'DPD',
+    deskripsi: 'Identitas visual, dokumentasi kegiatan, dan pengelolaan kanal informasi digital.',
+  },
+  PSDM: {
+    nama: 'Pemberdayaan Sumber Daya Mahasiswa',
+    singkatan: 'PSDM',
+    deskripsi: 'Pengembangan kapasitas akademik, nonakademik, dan pendampingan potensi mahasiswa.',
+  },
+  'Ketua Kelas': {
+    nama: 'Koordinator Kelas A–E',
+    singkatan: 'KORLAS',
+    deskripsi: 'Penghubung langsung koordinasi pengurus angkatan dengan mahasiswa di tiap kelas.',
+  },
+};
+
+export const PENGURUS_LIST = [
+  // BPH (6 orang)
+  {
+    id: 'bph-1',
+    nama: 'Rizkan Anwar Fauzi',
+    jabatan: 'Ketua Angkatan',
+    divisi: 'BPH',
+    tupoksiId: 'ketua',
+    urutan: 'BPH-01',
+  },
+  {
+    id: 'bph-2',
+    nama: 'Rayival Dede Saputra',
+    jabatan: 'Wakil Ketua Angkatan',
+    divisi: 'BPH',
+    tupoksiId: 'wakil-ketua',
+    urutan: 'BPH-02',
+  },
+  {
+    id: 'bph-3',
+    nama: 'Marsha Olivia',
+    jabatan: 'Sekretaris 1',
+    divisi: 'BPH',
+    tupoksiId: 'sekretaris',
+    urutan: 'BPH-03',
+  },
+  {
+    id: 'bph-4',
+    nama: 'Fitriani',
+    jabatan: 'Sekretaris 2',
+    divisi: 'BPH',
+    tupoksiId: 'sekretaris',
+    urutan: 'BPH-04',
+  },
+  {
+    id: 'bph-5',
+    nama: 'Reva Nur Budiman',
+    jabatan: 'Bendahara 1',
+    divisi: 'BPH',
+    tupoksiId: 'bendahara',
+    urutan: 'BPH-05',
+  },
+  {
+    id: 'bph-6',
+    nama: 'Triyana Wadia Hambali',
+    jabatan: 'Bendahara 2',
+    divisi: 'BPH',
+    tupoksiId: 'bendahara',
+    urutan: 'BPH-06',
+  },
+
+  // DEPR (4 orang)
+  {
+    id: 'depr-1',
+    nama: 'Muhammad Wandi Saputra Nurhasan',
+    jabatan: 'Anggota Divisi DEPR',
+    divisi: 'DEPR',
+    tupoksiId: 'depr',
+    urutan: 'DEPR-01',
+  },
+  {
+    id: 'depr-2',
+    nama: 'Muhammad Nur Faaiz',
+    jabatan: 'Anggota Divisi DEPR',
+    divisi: 'DEPR',
+    tupoksiId: 'depr',
+    urutan: 'DEPR-02',
+  },
+  {
+    id: 'depr-3',
+    nama: 'Andin Rais Hasanah',
+    jabatan: 'Anggota Divisi DEPR',
+    divisi: 'DEPR',
+    tupoksiId: 'depr',
+    urutan: 'DEPR-03',
+  },
+  {
+    id: 'depr-4',
+    nama: 'Ria Rahayani',
+    jabatan: 'Anggota Divisi DEPR',
+    divisi: 'DEPR',
+    tupoksiId: 'depr',
+    urutan: 'DEPR-04',
+  },
+
+  // DPD (4 orang)
+  {
+    id: 'dpd-1',
+    nama: 'Doniza',
+    jabatan: 'Anggota Divisi DPD',
+    divisi: 'DPD',
+    tupoksiId: 'dpd',
+    urutan: 'DPD-01',
+  },
+  {
+    id: 'dpd-2',
+    nama: 'Muhammad Rasyad Mubarok',
+    jabatan: 'Anggota Divisi DPD',
+    divisi: 'DPD',
+    tupoksiId: 'dpd',
+    urutan: 'DPD-02',
+  },
+  {
+    id: 'dpd-3',
+    nama: 'Ridzki Ahnovalrian Arifin',
+    jabatan: 'Anggota Divisi DPD',
+    divisi: 'DPD',
+    tupoksiId: 'dpd',
+    urutan: 'DPD-03',
+  },
+  {
+    id: 'dpd-4',
+    nama: 'Gustav',
+    jabatan: 'Anggota Divisi DPD',
+    divisi: 'DPD',
+    tupoksiId: 'dpd',
+    urutan: 'DPD-04',
+  },
+
+  // PSDM (4 orang)
+  {
+    id: 'psdm-1',
+    nama: 'Shora Rahma Futri',
+    jabatan: 'Anggota Divisi PSDM',
+    divisi: 'PSDM',
+    tupoksiId: 'psdm',
+    urutan: 'PSDM-01',
+  },
+  {
+    id: 'psdm-2',
+    nama: 'Abdul Ripki',
+    jabatan: 'Anggota Divisi PSDM',
+    divisi: 'PSDM',
+    tupoksiId: 'psdm',
+    urutan: 'PSDM-02',
+  },
+  {
+    id: 'psdm-3',
+    nama: 'Muhamad Frian',
+    jabatan: 'Anggota Divisi PSDM',
+    divisi: 'PSDM',
+    tupoksiId: 'psdm',
+    urutan: 'PSDM-03',
+  },
+  {
+    id: 'psdm-4',
+    nama: 'Alwan Fauzan',
+    jabatan: 'Anggota Divisi PSDM',
+    divisi: 'PSDM',
+    tupoksiId: 'psdm',
+    urutan: 'PSDM-04',
+  },
+
+  // Koordinator Kelas A–E
+  {
+    id: 'kk-a',
+    nama: 'Koordinator Kelas A',
+    jabatan: 'Ketua Kelas TI-25A',
+    divisi: 'Ketua Kelas',
+    tupoksiId: 'ketua-kelas',
+    urutan: 'KLS-A',
+  },
+  {
+    id: 'kk-b',
+    nama: 'Koordinator Kelas B',
+    jabatan: 'Ketua Kelas TI-25B',
+    divisi: 'Ketua Kelas',
+    tupoksiId: 'ketua-kelas',
+    urutan: 'KLS-B',
+  },
+  {
+    id: 'kk-c',
+    nama: 'Koordinator Kelas C',
+    jabatan: 'Ketua Kelas TI-25C',
+    divisi: 'Ketua Kelas',
+    tupoksiId: 'ketua-kelas',
+    urutan: 'KLS-C',
+  },
+  {
+    id: 'kk-d',
+    nama: 'Koordinator Kelas D',
+    jabatan: 'Ketua Kelas TI-25D',
+    divisi: 'Ketua Kelas',
+    tupoksiId: 'ketua-kelas',
+    urutan: 'KLS-D',
+  },
+  {
+    id: 'kk-e',
+    nama: 'Koordinator Kelas E',
+    jabatan: 'Ketua Kelas TI-25E',
+    divisi: 'Ketua Kelas',
+    tupoksiId: 'ketua-kelas',
+    urutan: 'KLS-E',
+  },
+];
